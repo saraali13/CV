@@ -1,8 +1,6 @@
 [Computer Vision Theory Notes — Labs 2 to 9.md](https://github.com/user-attachments/files/35738517/Computer.Vision.Theory.Notes.Labs.2.to.9.md)
 # Computer Vision Theory Notes — Labs 2 to 9
 
-Dec 2, 2026 · @Syed Muneeb Ur Rehman
-
 Short exam notes for Labs 2–9: the key idea of every topic in simple English, plus the code used in the manuals and in the lab tasks. Lab 2 has no manual, so it is written from standard theory (log, gamma, piecewise, histogram).
 
 All code assumes this setup:
